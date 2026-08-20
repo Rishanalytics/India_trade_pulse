@@ -51,6 +51,10 @@ The objective of this project is to provide a simple and interactive view of Ind
 - Top 10 Commodities by Export Value
 - Interactive Year and Commodity filters
 
+## 📊 Dashboard Preview
+
+<img src="./trade_pulse_dashrboard_preview.png" alt="India Trade Pulse Dashboard">
+
 ## 🔍 How to Use
 
 1. Download the Excel dashboard from the repository.
